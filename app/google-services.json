@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "440015891156",
+    "project_id": "gowthami-c801a",
+    "storage_bucket": "gowthami-c801a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:440015891156:android:fc157695452fdfa184a941",
+        "android_client_info": {
+          "package_name": "signup.gowthami"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNuEAT4mUr0iyZEKhPOQKkCrvRJUjVafw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
